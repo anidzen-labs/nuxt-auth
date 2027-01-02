@@ -374,7 +374,7 @@ endpoint name, the status and the code from the envelope.
 
 Auto-imported in `server/`: `getAuthToken(event)`, `requireAuthToken(event)`,
 `getAuthHeaders(event)`, `setAuthToken(event, token, expiresAt?)`, `clearAuthToken(event)`,
-`createAuthError(status, code, message?)`, and the error helpers below.
+`createAuthError(status, code, message?)`, and the error helpers below. By name: `import { setAuthToken } from '#auth-server'`.
 
 ```ts
 // server/api/orders/export.get.ts

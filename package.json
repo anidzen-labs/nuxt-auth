@@ -1,6 +1,6 @@
 {
   "name": "@anidzen/nuxt-auth",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "type": "module",
   "private": false,
   "description": "Nuxt 4 module for session auth against a token-issuing backend: the token lives in an httpOnly cookie on the server, pages get a deduplicated session composable and route guards",
@@ -45,7 +45,9 @@
   },
   "peerDependencies": {
     "@anidzen/nuxt-bff": ">=2.1.0",
-    "nuxt": "^4.2.0"
+    "nuxt": "^4.2.0",
+    "vue": "^3.5.0",
+    "vue-router": ">=4.5.0"
   },
   "peerDependenciesMeta": {
     "@anidzen/nuxt-bff": {

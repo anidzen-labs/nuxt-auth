@@ -371,7 +371,7 @@ export default defineNuxtPlugin((nuxtApp) => {
 
 Автоимпорты в `server/`: `getAuthToken(event)`, `requireAuthToken(event)`,
 `getAuthHeaders(event)`, `setAuthToken(event, token, expiresAt?)`, `clearAuthToken(event)`,
-`createAuthError(status, code, message?)` и помощники по ошибкам из раздела ниже.
+`createAuthError(status, code, message?)` и помощники по ошибкам из раздела ниже. По имени: `import { setAuthToken } from '#auth-server'`.
 
 ```ts
 // server/api/orders/export.get.ts
