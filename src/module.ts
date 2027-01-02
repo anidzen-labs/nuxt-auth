@@ -93,6 +93,7 @@ const auth: NuxtModule<ModuleOptions, { basePath: string }, true> = defineNuxtMo
      */
     const aliases = {
       '#auth-driver': resolver.resolve(`./runtime/server/drivers/${config.upstream.driver}`),
+      '#auth-server': resolver.resolve('./runtime/server/utils/auth'),
       '#auth': resolver.resolve('./runtime/types/session'),
     }
     Object.assign(nuxt.options.alias, aliases)

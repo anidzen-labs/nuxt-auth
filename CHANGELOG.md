@@ -6,6 +6,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.2.0] - 2027-01-02
+
+### Added
+
+- `#auth-server`: the server utilities by name, `import { setAuthToken } from '#auth-server'`, typed in every part of the app, tests of server files included.
+
+### Fixed
+
+- The package no longer declares `#imports` in its types. Where it was installed through a symbolic link, that declaration replaced the one of the app, and `defineEventHandler` or `createError` from `#imports` failed with TS2305.
+- `vue` and `vue-router` are named as peers, the package imports their types.
+
 ## [2.1.0] - 2026-12-29
 
 ### Security
